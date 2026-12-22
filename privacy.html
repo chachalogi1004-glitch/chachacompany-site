@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>개인정보처리방침 | 차차컴퍼니 (ChaCha Company)</title>
+  <meta name="description" content="차차컴퍼니(ChaCha Company) 개인정보처리방침 — 시행일 2026-12-22, 문의 contact@chachacompany.kr" />
+  <meta name="theme-color" content="#2563eb" />
+  <link rel="canonical" href="https://chachacompany.kr/privacy.html" />
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #5b6577;
+      --line: #e3e8f0;
+      --brand: #2563eb;
+      --brand-dark: #1d4ed8;
+      --brand-soft: #eaf1ff;
+      --radius: 18px;
+      --shadow: 0 1px 2px rgba(15, 23, 42, .04), 0 12px 32px rgba(15, 23, 42, .06);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.75; -webkit-font-smoothing: antialiased; word-break: keep-all;
+    }
+    a { color: var(--brand); }
+    .wrap { width: min(880px, 92%); margin: 0 auto; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(247, 249, 252, .88);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; letter-spacing: -.01em; color: var(--ink); }
+    .brand-mark {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--brand), #38bdf8);
+      display: grid; place-items: center; color: #fff; font-size: 15px; font-weight: 800;
+    }
+    .brand small { display: block; font-size: 11px; font-weight: 600; color: var(--muted); letter-spacing: .04em; line-height: 1.1; }
+    .brand span.name { font-size: 17px; line-height: 1.2; }
+    .nav .home { font-size: 14px; font-weight: 700; color: var(--muted); text-decoration: none; }
+    .nav .home:hover { color: var(--brand); }
+    main { padding: 52px 0 24px; }
+    .doc-head { margin-bottom: 22px; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+      padding: 6px 13px; font-size: 12.5px; font-weight: 800; color: var(--brand);
+    }
+    h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.2; letter-spacing: -.03em; margin: 16px 0 8px; font-weight: 800; }
+    .subtitle { font-size: 15px; color: var(--muted); margin: 0; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 16px; font-size: 13.5px; color: var(--muted); }
+    .meta span { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 6px 12px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 34px 32px; box-shadow: var(--shadow);
+    }
+    .toc {
+      background: linear-gradient(135deg, #eef4ff, #f4fbfa);
+      border: 1px solid var(--line); border-radius: 14px; padding: 18px 22px; margin-bottom: 30px;
+      font-size: 14px;
+    }
+    .toc strong { display: block; margin-bottom: 6px; font-size: 13px; letter-spacing: .04em; color: var(--brand); }
+    .toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 28px; }
+    .toc li { margin: 2px 0; }
+    .toc a { text-decoration: none; color: #334155; font-weight: 600; }
+    .toc a:hover { color: var(--brand); }
+    h2 { font-size: 19px; letter-spacing: -.01em; margin: 32px 0 10px; line-height: 1.4; scroll-margin-top: 84px; }
+    h2:first-of-type { margin-top: 0; }
+    h2 .num { color: var(--brand); margin-right: 6px; }
+    p { margin: 0 0 10px; color: #334155; font-size: 15px; }
+    ul, ol { margin: 6px 0 12px; padding-left: 22px; color: #334155; font-size: 15px; }
+    li { margin: 4px 0; }
+    .note {
+      background: #f4f7fc; border-left: 3px solid var(--brand); border-radius: 6px;
+      padding: 12px 16px; font-size: 14px; color: #475569; margin: 12px 0;
+    }
+    table { width: 100%; border-collapse: collapse; margin: 10px 0 14px; font-size: 14px; }
+    th, td { text-align: left; padding: 10px 12px; border: 1px solid var(--line); vertical-align: top; }
+    th { background: #f4f7fc; font-weight: 700; color: #334155; }
+    .contact-card {
+      margin-top: 8px; background: linear-gradient(135deg, #1d4ed8, #2563eb 55%, #0ea5e9);
+      color: #fff; border-radius: 16px; padding: 24px 26px;
+    }
+    .contact-card h2 { color: #fff; margin: 0 0 8px; }
+    .contact-card p, .contact-card li { color: rgba(255,255,255,.92); }
+    .contact-card a { color: #fff; font-weight: 800; }
+    .contact-card ul { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 4px; font-size: 14.5px; }
+    .en { border-top: 1px solid var(--line); margin-top: 34px; padding-top: 26px; }
+    .en h2 { margin-top: 0; }
+    .en p, .en li { font-size: 14px; }
+    footer { border-top: 1px solid var(--line); margin-top: 48px; padding: 28px 0 44px; background: #fff; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between; margin-bottom: 14px; font-size: 14px; font-weight: 600; }
+    .footer-links a { text-decoration: none; }
+    .biz { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 13px; color: var(--muted); margin: 0 0 10px; padding: 0; list-style: none; }
+    .copy { font-size: 12.5px; color: #94a3b8; margin: 0; }
+    @media (max-width: 640px) {
+      .card { padding: 24px 20px; }
+      .toc ol { columns: 1; }
+      main { padding-top: 34px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/" aria-label="차차컴퍼니 홈">
+        <span class="brand-mark" aria-hidden="true">차</span>
+        <span>
+          <span class="name">차차컴퍼니</span>
+          <small>CHACHA COMPANY</small>
+        </span>
+      </a>
+      <a class="home" href="/">← 홈으로</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="doc-head">
+        <span class="eyebrow">Privacy Policy · 개인정보처리방침</span>
+        <h1>개인정보처리방침</h1>
+        <p class="subtitle">차차컴퍼니(ChaCha Company)는 이용자의 개인정보를 소중히 여기며, 관련 법령을 준수합니다.</p>
+        <div class="meta">
+          <span>시행일 · 2026년 12월 22일</span>
+          <span>문의 · contact@chachacompany.kr</span>
+          <span>적용 대상 · 차차컴퍼니 모바일 앱 및 웹사이트</span>
+        </div>
+      </div>
+
+      <article class="card">
+        <nav class="toc" aria-label="목차">
+          <strong>목차</strong>
+          <ol>
+            <li><a href="#sec1">수집하는 개인정보 항목</a></li>
+            <li><a href="#sec2">개인정보의 이용 목적</a></li>
+            <li><a href="#sec3">보유 및 이용 기간</a></li>
+            <li><a href="#sec4">제3자 제공</a></li>
+            <li><a href="#sec5">처리 위탁 및 국외 이전</a></li>
+            <li><a href="#sec6">이용자의 권리</a></li>
+            <li><a href="#sec7">파기 방법</a></li>
+            <li><a href="#sec8">안전성 확보 조치</a></li>
+            <li><a href="#sec9">아동의 개인정보</a></li>
+            <li><a href="#sec10">쿠키 및 자동 수집 장치</a></li>
+            <li><a href="#sec11">방침의 변경</a></li>
+            <li><a href="#sec12">문의처</a></li>
+            <li><a href="#sec13">앱별 추가 고지</a></li>
+          </ol>
+        </nav>
+
+        <p>차차컴퍼니(ChaCha Company)(이하 “회사”)는 「개인정보 보호법」 등 관계 법령에 따라 이용자의 개인정보를 안전하게 보호하고, 관련 권리를 보장하기 위해 다음과 같이 개인정보처리방침을 공개합니다. 본 방침은 회사가 제공하는 모바일 애플리케이션(이하 “앱”) 및 웹사이트·관련 서비스(이하 “서비스”)에 적용됩니다.</p>
+
+        <h2 id="sec1"><span class="num">1.</span>수집하는 개인정보 항목 및 수집 방법</h2>
+        <p>회사는 서비스 제공에 꼭 필요한 최소한의 개인정보만 수집합니다. 실제로 수집되는 항목은 각 앱의 기능과 요청 권한에 따라 달라질 수 있으며, 구체적인 내용은 아래 <a href="#sec13">앱별 추가 고지</a>와 각 앱의 스토어 등록정보에서 확인할 수 있습니다.</p>
+        <ul>
+          <li><strong>계정 정보</strong>: 이메일 주소, 이름 또는 닉네임 등 회원가입·로그인 시 이용자가 직접 입력하는 정보</li>
+          <li><strong>기기 및 서비스 이용 정보</strong>: 기기 모델, 운영체제, 앱 버전, 접속 기록, 서비스 이용 기록, 오류 로그</li>
+          <li><strong>문의 정보</strong>: 문의 접수 시 이용자가 제공하는 이메일 주소 및 문의 내용</li>
+          <li><strong>선택적 권한</strong>: 카메라, 사진·파일 접근, 위치, 알림 등 서비스 기능 수행에 필요한 권한을 이용자의 동의를 받아 사용</li>
+        </ul>
+        <p><strong>수집 방법</strong>: 앱 설치·회원가입 과정에서 이용자가 직접 입력, 서비스 이용 과정에서 자동으로 생성·수집, 고객 문의 시 이용자가 제공.</p>
+
+        <h2 id="sec2"><span class="num">2.</span>개인정보의 수집 및 이용 목적</h2>
+        <ul>
+          <li>서비스 제공 및 운영: 앱 기능 제공, 계정 관리, 로그인 및 본인 확인</li>
+          <li>고객 지원: 문의 응대, 공지사항 전달, 오류 확인 및 해결</li>
+          <li>서비스 개선: 이용 현황 분석을 통한 기능 개선 및 신규 서비스 개발</li>
+          <li>법적 의무 준수 및 부정 이용 방지</li>
+        </ul>
+
+        <h2 id="sec3"><span class="num">3.</span>개인정보의 보유 및 이용 기간</h2>
+        <p>회사는 개인정보의 수집 및 이용 목적이 달성되면 지체 없이 해당 개인정보를 파기합니다. 다만 관련 법령에 따라 보존이 필요한 경우에는 해당 기간 동안 보관합니다.</p>
+        <table>
+          <thead>
+            <tr><th>구분</th><th>보유 기간</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>회원 계정 정보</td><td>회원 탈퇴 시까지 (탈퇴 후 지체 없이 파기)</td></tr>
+            <tr><td>문의 정보</td><td>문의 처리 완료 후 3년 또는 이용자의 삭제 요청 시</td></tr>
+            <tr><td>법령에 따른 기록</td><td>전자상거래 등에서의 계약·결제 기록 5년, 접속 기록 3개월 등 해당 법령에서 정한 기간</td></tr>
+          </tbody>
+        </table>
+
+        <h2 id="sec4"><span class="num">4.</span>개인정보의 제3자 제공</h2>
+        <p>회사는 이용자의 개인정보를 원칙적으로 제3자에게 제공하지 않습니다. 다만 다음의 경우에는 예외로 합니다.</p>
+        <ul>
+          <li>이용자가 사전에 동의한 경우</li>
+          <li>법령의 규정에 의하거나, 수사 목적으로 법령에 정해진 절차와 방법에 따라 수사기관의 요구가 있는 경우</li>
+        </ul>
+
+        <h2 id="sec5"><span class="num">5.</span>개인정보 처리의 위탁 및 국외 이전</h2>
+        <p>회사는 원활한 서비스 제공을 위해 다음과 같은 외부 서비스를 이용할 수 있으며, 관련 법령에 따라 적절한 보호조치를 취합니다.</p>
+        <ul>
+          <li><strong>앱 배포 및 웹 호스팅</strong>: Google Play(Google LLC), App Store(Apple Inc.), GitHub Pages(GitHub, Inc.)</li>
+          <li><strong>이메일</strong>: Zoho Mail(Zoho Corporation) — 문의 응대 및 공지</li>
+        </ul>
+        <p>위 서비스의 처리 서버는 국외에 위치할 수 있습니다. 위탁 또는 국외 이전 내용이 변경되는 경우 본 방침을 통해 공개합니다.</p>
+
+        <h2 id="sec6"><span class="num">6.</span>이용자의 권리·의무 및 행사 방법</h2>
+        <p>이용자는 언제든지 자신의 개인정보에 대해 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다. 요청은 아래 <a href="#sec12">문의처</a> 이메일로 보내 주시면 지체 없이 조치하겠습니다. 이용자가 입력한 정보는 앱 또는 서비스 내에서 직접 확인·수정하거나 계정을 삭제할 수 있습니다.</p>
+
+        <h2 id="sec7"><span class="num">7.</span>개인정보의 파기 방법</h2>
+        <ul>
+          <li>전자적 파일 형태로 저장된 개인정보: 복구가 불가능한 방법으로 삭제</li>
+          <li>종이 문서 형태로 저장된 개인정보: 분쇄하거나 소각하여 파기</li>
+        </ul>
+
+        <h2 id="sec8"><span class="num">8.</span>개인정보의 안전성 확보 조치</h2>
+        <p>회사는 개인정보의 안전한 처리를 위해 접근 권한 최소화, 전송 구간 암호화(HTTPS) 등 합리적인 기술적·관리적 조치를 취합니다.</p>
+
+        <h2 id="sec9"><span class="num">9.</span>아동의 개인정보</h2>
+        <p>회사는 원칙적으로 만 14세 미만 아동(거주 국가의 법령에서 정한 연령 미만의 아동을 포함)의 개인정보를 고의로 수집하지 않습니다. 관련 법령에 따라 법정대리인의 동의가 필요한 경우에는 동의를 받은 후 정보를 처리합니다.</p>
+
+        <h2 id="sec10"><span class="num">10.</span>쿠키 및 자동 수집 장치</h2>
+        <p>회사의 웹사이트는 별도의 쿠키나 추적 도구를 사용하지 않습니다. 앱에서 광고 식별자 등 자동 수집 장치를 사용하는 경우에는 앱별 고지에서 안내하며, 이용자는 기기 설정에서 이를 재설정하거나 제한할 수 있습니다.</p>
+
+        <h2 id="sec11"><span class="num">11.</span>개인정보처리방침의 변경</h2>
+        <p>본 방침이 변경되는 경우 회사는 시행일 7일 전부터 본 웹사이트를 통해 공지합니다. 이용자의 권리에 중요한 변경이 있는 경우에는 시행일 30일 전에 공지합니다.</p>
+
+        <h2 id="sec12"><span class="num">12.</span>문의처</h2>
+        <div class="contact-card">
+          <h2>개인정보 관련 문의</h2>
+          <p>개인정보의 열람·정정·삭제·처리 정지 등 요청과 문의는 아래 이메일로 연락해 주세요.</p>
+          <ul>
+            <li>회사명: 차차컴퍼니 (ChaCha Company)</li>
+            <li>대표: 차의진</li>
+            <li>사업자등록번호: 309-31-01894</li>
+            <li>주소: 전남광주통합특별시 강진군 강진읍 동성로 27</li>
+            <li>이메일: <a href="mailto:contact@chachacompany.kr">contact@chachacompany.kr</a></li>
+          </ul>
+        </div>
+
+        <h2 id="sec13"><span class="num">13.</span>앱별 추가 고지</h2>
+        <p>회사는 여러 모바일 앱을 개발·운영할 수 있으며, 각 앱이 수집하는 정보와 요청 권한은 앱마다 다를 수 있습니다. 각 앱에 적용되는 구체적인 내용은 다음의 위치에서 확인할 수 있습니다.</p>
+        <ul>
+          <li>Google Play 스토어의 해당 앱 “데이터 보안” 섹션</li>
+          <li>Apple App Store의 해당 앱 “개인정보 보호” 섹션</li>
+          <li>해당 앱 내 설정 또는 앱별 개인정보처리방침 고지</li>
+        </ul>
+        <div class="note">앱별 추가 고지가 본 방침과 다른 내용을 정하는 경우, 해당 앱에는 앱별 고지가 우선 적용됩니다.</div>
+
+        <section class="en" lang="en">
+          <h2>Privacy Policy — English Summary</h2>
+          <p>ChaCha Company (“we”, “us”) respects your privacy. This Privacy Policy explains how we handle personal information in our mobile applications and website (chachacompany.kr).</p>
+          <ul>
+            <li><strong>Information we collect:</strong> only the minimum information necessary to provide our services, such as account information you provide (e.g., email address), device and usage data, and inquiry details. The exact data collected depends on the app and its features; see the app’s store listing for details.</li>
+            <li><strong>How we use it:</strong> to provide and operate our services, respond to inquiries, improve our services, and comply with legal obligations.</li>
+            <li><strong>Retention:</strong> we delete personal information when its purpose is fulfilled, except where retention is required by law.</li>
+            <li><strong>Sharing:</strong> we do not sell or provide personal information to third parties, except with your consent or as required by law. We may use service providers such as Google Play, Apple App Store, GitHub Pages and Zoho Mail, whose servers may be located outside your country.</li>
+            <li><strong>Your rights:</strong> you may request access, correction, deletion, or restriction of your personal information at any time.</li>
+            <li><strong>Children:</strong> we do not knowingly collect personal information from children below the age required by applicable law without appropriate consent.</li>
+            <li><strong>Contact:</strong> <a href="mailto:contact@chachacompany.kr">contact@chachacompany.kr</a></li>
+          </ul>
+          <p>Effective date: December 22, 2026. If there is any conflict between this English summary and the Korean version, the Korean version prevails.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-links">
+        <a class="brand" href="/" aria-label="차차컴퍼니 홈">
+          <span class="brand-mark" aria-hidden="true">차</span>
+          <span><span class="name">차차컴퍼니 (ChaCha Company)</span></span>
+        </a>
+        <span>
+          <a href="/">홈</a> · <a href="/privacy.html">개인정보처리방침</a> · <a href="mailto:contact@chachacompany.kr">contact@chachacompany.kr</a>
+        </span>
+      </div>
+      <ul class="biz">
+        <li><b>상호</b> 차차컴퍼니 (ChaCha Company)</li>
+        <li><b>대표</b> 차의진</li>
+        <li><b>사업자등록번호</b> 309-31-01894</li>
+        <li><b>소재지</b> 전남광주통합특별시 강진군 강진읍 동성로 27</li>
+      </ul>
+      <p class="copy">© 2026 ChaCha Company. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
